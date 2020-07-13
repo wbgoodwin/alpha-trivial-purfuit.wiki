@@ -1,1 +1,1 @@
-![ER Diagram](https://app.genmymodel.com/api/projects/_-qi28MSaEeqgY5yD8SByCQ/diagrams/_-qjeAcSaEeqgY5yD8SByCQ/jpeg)
+![ER Diagram](https://ibb.co/HTQy5QD)
